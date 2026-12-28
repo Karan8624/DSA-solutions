@@ -40,7 +40,7 @@ class Solution:
             else:
                 left = mid + 1
         
-        end = mid
+        end = mid 
         left = mid+1
         right = l-1
         while left <= right:
@@ -53,4 +53,4 @@ class Solution:
             else:
                 left = mid + 1
     
-        return [start , end]
+        return [start , end]    
